@@ -33,8 +33,10 @@ class Miss extends Thread {
 
 public class Ex3 {
     public static void main(String[] args) {
- 
-        // TODO add code
- 
+        Shot s1 = new Shot();
+        s1.show();
+        
+        Miss m1 = new Miss();
+        m1.show();
     }
 }

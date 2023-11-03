@@ -7,19 +7,20 @@ package com.mycompany.lab6;
 /**
  *
  * @author ntu-user
- */
+*/
 
 class Shot2 extends Thread {
- 
+     
     @Override
     public void run()
     {
         for (int i = 0; i < 5; i++) {
- 
-            // Print statement
             System.out.println("Shot");
- 
-            // TODO create a delay of 100 ms
+            try {
+                Thread.sleep(100);
+            }
+            catch (Exception e) {
+            }
         }
     }
 }
@@ -30,10 +31,12 @@ class Miss2 extends Thread {
     public void run()
     {
         for (int i = 0; i < 5; i++) {
- 
             System.out.println("Miss");
- 
-            // TODO create a delay of 100 ms
+            try {
+                Thread.sleep(100);
+            }
+            catch (Exception e) {
+            }
         }
     }
 }
@@ -42,7 +45,10 @@ public class Ex4 {
  
     public static void main(String[] args)
     {
- 
-        // TODO add code here!
+        Shot2 s2 = new Shot2();
+        s2.start();
+        
+        Miss2 m2 = new Miss2();
+        m2.start();
     }
 }

@@ -43,7 +43,12 @@ class MyThread4 implements Runnable {
 public class Ex2 {
     public static void main(String[] args)
     {
- 
-        // TODO add your code here
+        MyThread3 t3 = new MyThread3();
+        Thread T3 = new Thread(t3);
+        T3.start();
+        
+        MyThread4 t4 = new MyThread4();
+        Thread T4 = new Thread(t4);
+        T4.start();
     }
 }

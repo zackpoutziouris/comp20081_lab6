@@ -14,6 +14,7 @@ class MyThread1 extends Thread {
     {
         System.out.println("Thread1 is running");
     }
+    
 }
  
 class MyThread2 extends Thread {
@@ -28,7 +29,10 @@ class MyThread2 extends Thread {
 public class Ex1 {
 
     public static void main(String[] args) {
+        MyThread1 t1 = new MyThread1();
+        t1.start();
         
-        //TODO add code here 
+        MyThread2 t2 = new MyThread2();
+        t2.start();
     }
 }
